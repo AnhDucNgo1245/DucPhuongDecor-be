@@ -1,2 +1,2 @@
-# DucPhuongDecor-be
-BackEnd for DucPhuongDecor furnitures shop's website !
+# ShopeeClone-be
+BackEnd for Shopee website !
